@@ -49,14 +49,14 @@ El HPA nunca reducía pods  →  HPA por memoria con un modelo que ocupa memoria
 
 [Leer cómo los encontré y los resolví (en inglés) →](https://duqueom.github.io/ML-MLOps-Portfolio/technical-evidence/)
 
-**[read_aloud](https://github.com/DuqueOM/read_aloud)** · una app de texto a voz que uso todos los días<br>
+**[yomika-voice](https://github.com/DuqueOM/yomika-voice)** · una app de texto a voz que uso todos los días<br>
 Lee en voz alta el texto seleccionado en Windows con voces neuronales locales, en español e inglés en el mismo texto,
 sin internet.
 Ajusté una voz de Qwen3-TTS con LoRA (una técnica de fine-tuning, es decir, de ajuste fino de un modelo) en mi propia
 GPU (RTX 5070 Laptop GPU, 8 GB), elegí la configuración de entrenamiento y la época final, y usé WavLM para comparar
 voces. 15 ADRs registran las decisiones. Construida con agentes de programación con IA.
 
-<p align="center"><img src="https://raw.githubusercontent.com/DuqueOM/read_aloud/main/docs/media/demo.gif" alt="Demo de read_aloud: el texto seleccionado se lee en voz alta y cada frase se resalta" width="580"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/DuqueOM/yomika-voice/main/docs/media/demo.gif" alt="Demo de yomika-voice: el texto seleccionado se lee en voz alta y cada frase se resalta" width="580"></p>
 
 ## Cómo trabajo
 

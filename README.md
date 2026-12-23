@@ -42,12 +42,12 @@ HPA never scales down      →  memory-based HPA with a fixed ML memory footprin
 
 [Read how I found and fixed them →](https://duqueom.github.io/ML-MLOps-Portfolio/technical-evidence/)
 
-**[read_aloud](https://github.com/DuqueOM/read_aloud)** · a text-to-speech app I use every day<br>
+**[yomika-voice](https://github.com/DuqueOM/yomika-voice)** · a text-to-speech app I use every day<br>
 Reads selected text aloud on Windows with local neural voices, in Spanish and English in the same text, offline.
 I fine-tuned a Qwen3-TTS voice with LoRA on my own GPU (RTX 5070 Laptop GPU, 8 GB), chose the training setup and the final
 epoch, and used WavLM to compare voices. 15 ADRs record the decisions. Built with AI coding agents.
 
-<p align="center"><img src="https://raw.githubusercontent.com/DuqueOM/read_aloud/main/docs/media/demo.gif" alt="read_aloud demo: selected text is read aloud and each sentence is highlighted" width="580"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/DuqueOM/yomika-voice/main/docs/media/demo.gif" alt="yomika-voice demo: selected text is read aloud and each sentence is highlighted" width="580"></p>
 
 ## How I work
 
