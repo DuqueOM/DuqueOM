@@ -47,7 +47,7 @@ Reads selected text aloud on Windows with local neural voices, in Spanish and En
 I fine-tuned a Qwen3-TTS voice with LoRA on my own GPU (RTX 5070 Laptop GPU, 8 GB), chose the training setup and the final
 epoch, and used WavLM to compare voices. 15 ADRs record the decisions. Built with AI coding agents.
 
-<p align="center"><img src="https://raw.githubusercontent.com/DuqueOM/yomika-voice/main/docs/media/demo.gif" alt="yomika-voice demo: selected text is read aloud and each sentence is highlighted" width="580"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/DuqueOM/yomika-voice/main/docs/media/en/demo.gif" alt="yomika-voice demo: selected text is read aloud and each sentence is highlighted" width="580"></p>
 
 ## How I work
 
